@@ -7,9 +7,12 @@ using LoanManagement.Infrastructure.Repositories.Interface;
 using Microsoft.EntityFrameworkCore;
 using FluentMigrator.Runner;
 using System.Reflection;
+using LoanManagement.API.Configuration;
 
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.AddSerilogConfig();
 
 // Add services to the container.
 
