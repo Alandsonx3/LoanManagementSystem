@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/backend/">
+    <Project Path="src/backend/LoanManagement.API/LoanManagement.API.csproj" Id="78415102-0f85-43dc-97ed-25107875b253" />
+    <Project Path="src/backend/LoanManagement.Application/LoanManagement.Application.csproj" Id="a396fd28-762e-4fda-b2a2-c481386f47da" />
+    <Project Path="src/backend/LoanManagement.Domain/LoanManagement.Domain.csproj" Id="b2525041-ed67-4dd2-8d5a-35e7d6781fe9" />
+    <Project Path="src/backend/LoanManagement.Infrastructure/LoanManagement.Infrastructure.csproj" Id="cf5f0757-98cd-4775-b10b-49ecdc6684c1" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
